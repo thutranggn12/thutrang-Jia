@@ -14,6 +14,7 @@
       <div class="container header-inner">
         <a href="#top" class="wordmark" lang="vi">Thu Trang</a>
         <nav aria-label="페이지 메뉴">
+          <a href="#about">자기소개</a>
           <a href="#interests">관심 분야</a>
           <a href="#activities">수업 활동</a>
           <a href="#goal">앞으로의 목표</a>
@@ -27,11 +28,21 @@
           <h1 id="name" lang="vi">NGUYEN <br />THU TRANG</h1>
           <p class="subtitle">한국어교육을 공부하는 베트남 유학생</p>
           <p class="intro">안녕하세요. 저는 한국에서 국제한국어교육을 공부하는 베트남 유학생입니다. 제 학습 경험을 바탕으로 초급 학습자가 한국어를 자신 있게 사용할 수 있도록 돕는 방법에 관심이 있습니다.</p>
-          <a class="button" href="#interests">나의 이야기<span class="down-arrow" aria-hidden="true"></span></a>
+          <a class="button" href="#about">나의 이야기<span class="down-arrow" aria-hidden="true"></span></a>
         </div>
         <div class="hero-art">
           <img class="hero-image" src="/images/study.webp" width="1536" height="1024" fetchpriority="high" alt="펼쳐 놓은 한국어 교재를 보며 필기하는 여성 유학생" />
         </div>
+      </section>
+      <section id="about" class="container profile" aria-labelledby="about-title">
+        <h2 id="about-title">자기소개</h2>
+        <dl class="profile-grid">
+          <div><dt>이름</dt><dd lang="vi">NGUYEN THU TRANG</dd></div>
+          <div><dt>국적</dt><dd>베트남</dd></div>
+          <div><dt>학교</dt><dd>서울과학종합대학원대학교</dd></div>
+          <div><dt>전공</dt><dd>한국교육경영</dd></div>
+          <div><dt>현재</dt><dd>한국에서 유학 중</dd></div>
+        </dl>
       </section>
       <section id="interests" class="interest-band" aria-labelledby="interests-title">
         <div class="container interest-inner">
@@ -50,23 +61,49 @@
           <article class="activity-card activity-rose">
             <img src="/images/pair.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="교재를 펼치고 짝을 지어 이야기하는 두 학생" />
             <div class="activity-copy">
-              <h3>초급 한국어 학습 활동 설계</h3>
+              <h3 id="pair-title">초급 한국어 학습 활동 설계</h3>
               <p>교재에서 배운 표현을 활용하는 말하기 활동을 구성했습니다.</p>
+              <button class="activity-action" type="button" aria-haspopup="dialog" aria-labelledby="pair-title pair-action" id="pair-action">자세히 보기</button>
             </div>
+            <template>
+              <p>두 학습자가 손님과 직원 역할을 맡아 음료 주문을 연습합니다. 음료를 바꾸고 역할을 바꿔 다시 말해 봅니다.</p>
+              <dl class="activity-example">
+                <div><dt>직원</dt><dd>어서 오세요. 뭐 드릴까요?</dd></div>
+                <div><dt>손님</dt><dd>아이스 아메리카노 한 잔 주세요.</dd></div>
+                <div><dt>직원</dt><dd>매장에서 드시나요?</dd></div>
+                <div><dt>손님</dt><dd>네, 여기서 마실게요.</dd></div>
+              </dl>
+            </template>
           </article>
           <article class="activity-card activity-mint">
             <img src="/images/assessment.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="물음표가 적힌 질문 카드와 평가 체크리스트" />
             <div class="activity-copy">
-              <h3>말하기 문항과 평가 기준 작성</h3>
+              <h3 id="assessment-title">말하기 문항과 평가 기준 작성</h3>
               <p>말하기 문항을 만들고 답변을 평가할 기준을 정리했습니다.</p>
+              <button class="activity-action" type="button" aria-haspopup="dialog" aria-labelledby="assessment-title assessment-action" id="assessment-action">자세히 보기</button>
             </div>
+            <template>
+              <p>예시 문항 <strong>“주말에 무엇을 했어요?”</strong></p>
+              <dl class="activity-example">
+                <div><dt>적절성</dt><dd>주말에 한 일을 질문에 맞게 답했나요?</dd></div>
+                <div><dt>충실도</dt><dd>어디에서 무엇을 했는지 구체적으로 말했나요?</dd></div>
+                <div><dt>말의 흐름</dt><dd>문장이 자연스럽게 이어져 듣는 사람이 이해하기 쉬운가요?</dd></div>
+              </dl>
+            </template>
           </article>
           <article class="activity-card activity-lavender">
             <img src="/images/teachers.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="한 테이블에 모여 교재를 보며 수업을 준비하는 교사들" />
             <div class="activity-copy">
-              <h3>교육기관 운영 사례 분석</h3>
+              <h3 id="teachers-title">교육기관 운영 사례 분석</h3>
               <p>교사 간 소통과 협력이 수업 운영에 미치는 영향을 살펴봤습니다.</p>
+              <button class="activity-action" type="button" aria-haspopup="dialog" aria-labelledby="teachers-title teachers-action" id="teachers-action">자세히 보기</button>
             </div>
+            <template>
+              <ol class="activity-questions">
+                <li>담당 교사가 바뀔 때, 이전 교사는 수업 진도와 학습자가 어려워한 내용을 다음 교사에게 어떻게 전달할 수 있을까요?</li>
+                <li>교사들이 활동지와 수업 자료를 쉽게 찾아 활용할 수 있도록 어떤 방식으로 공유하면 좋을까요?</li>
+              </ol>
+            </template>
           </article>
         </div>
       </section>
@@ -78,6 +115,16 @@
         </div>
       </section>
     </main>
+
+    <dialog class="activity-dialog" aria-labelledby="activity-dialog-title">
+      <div class="activity-dialog-header">
+        <h2 id="activity-dialog-title"></h2>
+        <form method="dialog">
+          <button class="activity-action" type="submit" autofocus>닫기</button>
+        </form>
+      </div>
+      <div class="activity-dialog-content"></div>
+    </dialog>
 
     <footer id="contact" class="contact-band" aria-labelledby="contact-title">
       <div class="container contact-inner">
