@@ -1,0 +1,25 @@
+[
+ {
+  "shape": "Letter",
+  "theme": "Dose",
+  "axes": "light/grotesk-sans/chromatic-green",
+  "hero": "split",
+  "nav": "edge-aligned",
+  "footer": "statement",
+  "imagery": "four original pastel 2D illustrations",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "08d634d-dose-korean-education",
+  "sections": [
+   "Introduction",
+   "Interests",
+   "Class activities",
+   "Goal"
+  ],
+  "signature": "Korean learner at a sunlit desk",
+  "waived": [],
+  "prompt": "NGUYEN THU TRANG Korean self-introduction in the Dose theme",
+  "date": "2026-12-04",
+  "mode": "build"
+ }
+]

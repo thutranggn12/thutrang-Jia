@@ -1,0 +1,6 @@
+{
+  "framework": "Vite + Vanilla JavaScript",
+  "sources": ["package.json:6", "index.html:10", "src/main.js:1"],
+  "preserved": ["Vite build and development commands", "Vanilla JavaScript"],
+  "introduced": ["Korean self-introduction", "Dose theme", "Four project-local illustrations", "One-time activity card reveal"]
+}
